@@ -16,4 +16,4 @@ Je suis le seul développeur de la boutique iCarsoft France. Je l’ai fait pass
 
 Je prends des missions en freelance le soir et le week-end, à distance : boutique Shopify, application web, outil interne ou site existant à reprendre.
 
-[matthieu.munoz.pro@gmail.com](mailto:matthieu.munoz.pro@gmail.com) ou [LinkedIn](https://www.linkedin.com/in/matthieu-munoz-798b33184)
+[matthieu.munoz.pro@gmail.com](mailto:matthieu.munoz.pro@gmail.com) ou [LinkedIn](https://www.linkedin.com/in/matthieu-munoz)

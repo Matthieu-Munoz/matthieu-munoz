@@ -16,4 +16,4 @@ I'm the only developer behind the iCarsoft France store. I moved it from WiziSho
 
 I take freelance projects on evenings and weekends, remotely: a Shopify store, a web app, an internal tool or an existing site to take over.
 
-[matthieu.munoz.pro@gmail.com](mailto:matthieu.munoz.pro@gmail.com) or [LinkedIn](https://www.linkedin.com/in/matthieu-munoz-798b33184)
+[matthieu.munoz.pro@gmail.com](mailto:matthieu.munoz.pro@gmail.com) or [LinkedIn](https://www.linkedin.com/in/matthieu-munoz)
